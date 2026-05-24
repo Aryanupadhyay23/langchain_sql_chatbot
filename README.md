@@ -1,36 +1,31 @@
----
-title: SQL Chat Assistant
-emoji: 🦜
-colorFrom: blue
-colorTo: green
-sdk: streamlit
-sdk_version: 1.57.0
-app_file: app.py
-pinned: false
-license: mit
----
-
 # 🦜 SQL Chat Assistant
 
 An AI-powered SQL chatbot built using LangChain, Groq, Streamlit, and SQLite/MySQL that converts natural language into SQL queries and provides intelligent database insights.
+
+## 🚀 Live Demo
+
+[SQL Chat Assistant Live Demo](https://huggingface.co/spaces/Aryan2301/langchain-sql-chatbot)
 
 ---
 
 # Features
 
-- Chat with SQLite databases
-- Connect your own MySQL database
-- Natural language to SQL conversion
-- Powered by Groq LLMs
-- Built with LangChain SQL Agent
-- Streamlit chat interface
-- Supports Hugging Face deployment
-- Environment variable support using `.env` and Hugging Face Secrets
+- Natural Language to SQL Conversion
+- Chat with SQLite Databases
+- Connect Your Own MySQL Database
+- AI-Powered SQL Agent using LangChain
+- Groq LLM Integration
+- Streamlit Chat Interface
+- Modular Production-Ready Architecture
+- Environment Variable Support
+- Hugging Face Deployment Ready
+- Secure Read-Only SQLite Access
 
 ---
 
 # Tech Stack
 
+- Python
 - Streamlit
 - LangChain
 - LangChain Community
@@ -38,21 +33,26 @@ An AI-powered SQL chatbot built using LangChain, Groq, Streamlit, and SQLite/MyS
 - SQLite
 - MySQL
 - SQLAlchemy
+- Hugging Face Spaces
 
 ---
 
-# Project Structure
+# Project Architecture
 
 ```bash
 .
 ├── app.py
 ├── requirements.txt
 ├── Dockerfile
+├── README.md
 ├── student.db
+│
 ├── data/
 │   └── create_database.py
 │
 ├── src/
+│   ├── __init__.py
+│   │
 │   ├── config/
 │   │   └── settings.py
 │   │
@@ -78,9 +78,52 @@ An AI-powered SQL chatbot built using LangChain, Groq, Streamlit, and SQLite/MyS
 
 ---
 
+# How It Works
+
+```text
+User Question
+      ↓
+LangChain SQL Agent
+      ↓
+LLM Generates SQL Query
+      ↓
+SQLAlchemy Executes Query
+      ↓
+Database Returns Results
+      ↓
+LLM Generates Final Response
+```
+
+---
+
+# Supported Databases
+
+- SQLite
+- MySQL
+
+---
+
+# Example Queries
+
+```text
+Show top 5 students by marks
+
+List students from Delhi
+
+How many students are in Data Science?
+
+Show average marks by class
+
+Find students with attendance above 90%
+
+Show all female students in Machine Learning
+```
+
+---
+
 # Local Setup
 
-## Clone Repository
+## 1. Clone Repository
 
 ```bash
 git clone https://github.com/your-username/langchain-sql-chatbot.git
@@ -90,7 +133,7 @@ cd langchain-sql-chatbot
 
 ---
 
-## Create Virtual Environment
+## 2. Create Virtual Environment
 
 ```bash
 python -m venv venv
@@ -112,7 +155,7 @@ source venv/bin/activate
 
 ---
 
-## Install Dependencies
+## 3. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
@@ -120,7 +163,7 @@ pip install -r requirements.txt
 
 ---
 
-## Create `.env`
+## 4. Create `.env`
 
 ```env
 GROQ_API_KEY=your_groq_api_key
@@ -128,7 +171,7 @@ GROQ_API_KEY=your_groq_api_key
 
 ---
 
-## Run Application
+## 5. Run Application
 
 ```bash
 streamlit run app.py
@@ -140,15 +183,14 @@ streamlit run app.py
 
 ## Create Hugging Face Space
 
-- Choose:
-  - SDK → Streamlit
-  - Visibility → Public or Private
+- SDK → Streamlit
+- Python Version → 3.11
 
 ---
 
 ## Add Secret
 
-Go to:
+Go To:
 
 ```text
 Settings → Secrets
@@ -158,43 +200,21 @@ Add:
 
 ```text
 Key: GROQ_API_KEY
-Value: your_actual_groq_key
+Value: your_actual_groq_api_key
 ```
 
 ---
 
-## Upload Files
+## Upload Project Files
 
 Upload:
 - app.py
 - requirements.txt
 - Dockerfile
+- README.md
 - student.db
 - src/
 - data/
-
----
-
-# Supported Databases
-
-- SQLite
-- MySQL
-
----
-
-# Example Questions
-
-```text
-Show top 5 students by marks
-
-How many students are in Data Science?
-
-List students from Delhi
-
-Average marks by class
-
-Show students with attendance greater than 90%
-```
 
 ---
 
@@ -210,6 +230,26 @@ Show students with attendance greater than 90%
 
 - Python 3.11+
 - Groq API Key
+
+---
+
+# Future Improvements
+
+- LangGraph Integration
+- Query Memory
+- SQL Query Visualization
+- Multi-Database Support
+- Authentication System
+- Query History
+- CSV Upload Support
+- Charts and Analytics
+- Agentic AI Workflow
+
+---
+
+# References
+
+LangChain provides modern agent tooling and SQL integrations for building intelligent database assistants. :contentReference[oaicite:1]{index=1}
 
 ---
 
